@@ -1,0 +1,37 @@
+.hero-section {
+    background-color: #0f172a;
+    background-image: linear-gradient(180deg, rgba(30, 64, 175, 0.1) 0%, rgba(15, 23, 42, 1) 70%);
+}
+
+.services-hero, .cantact-hero {
+    background-color: #f0f4ff;
+}
+
+.abount-hero {
+    background: linear-gradient(180deg, #e0e7ff 0%, #f9fafb 100%);
+}
+
+.service-separator {
+    width: 50px;
+    height: 4px;
+    background-color: #06b6d4;
+    margin: 0 auto 20px auto;
+    border-radius: 2px;
+}
+
+.value-card:hover {
+    box-shadow: 0 10px 15px rgba(30, 64, 175, 0.1);
+    transform: translateY(-5px);
+}
+
+input[type="text"], input[type="email"], input[type="number"], textarea {
+    border-radius: 8px;
+    padding: 12px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #1e40af; /* primary-blue */
+    box-shadow: 0 0 0 3px rgba(30, 64, 175, 0.2);
+    outline: none;
+}

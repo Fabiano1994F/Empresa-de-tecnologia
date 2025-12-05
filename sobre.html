@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós - F&S TECH</title>
+    <!-- Carrega o Tailwind CSS para estilização moderna e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuração do Tailwind para usar a fonte Inter e cores personalizadas -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1e40af', // Azul escuro da empresa
+                        'secondary-cyan': '#06b6d4', // Ciano para destaque
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Link para a fonte Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Link para a folha de estilo customizada -->
+    <link rel="stylesheet" href="style.css">
+    <!-- O bloco <style> foi removido. O CSS customizado agora está em style.css (classes .about-hero e .value-card) -->
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+    <!-- CABEÇALHO (Header) e Navegação (Consistente com as outras páginas) -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="text-2xl font-extrabold text-primary-blue flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2 text-secondary-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2m-6 12v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 13h10v-2H7v2z"/>
+                </svg>
+                F&S TECH
+            </a>
+            
+            <!-- Links de Navegação (Placeholder) -->
+            <div class="hidden sm:flex space-x-6 items-center">
+                <a href="index.html" class="text-gray-600 hover:text-primary-blue font-medium">Início</a>
+                <a href="servicos.html" class="text-gray-600 hover:text-primary-blue font-medium">Serviços</a>
+                <a href="#" class="text-primary-blue font-bold border-b-2 border-primary-blue">Sobre Nós</a>
+                <a href="contato.html" class="bg-primary-blue hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg shadow-lg transition duration-300">
+                    Fale Conosco
+                </a>
+            </div>
+            
+            <!-- Menu Hamburger (simples) para mobile - CTA principal visível -->
+            <a href="contato.html" class="sm:hidden bg-primary-blue hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg shadow-lg transition duration-300">
+                Contato
+            </a>
+        </nav>
+    </header>
+
+    <!-- SEÇÃO HERO - Título e Subtítulo (Usa classe .about-hero do style.css) -->
+    <section class="about-hero py-16 text-center">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-extrabold text-primary-blue mb-4">
+                Construindo o Futuro Digital Juntos
+            </h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                Conheça a nossa história, a paixão que nos move e os princípios que guiam cada projeto que realizamos.
+            </p>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SOBRE NÓS - Detalhes da Empresa -->
+    <section id="detalhes" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="md:flex md:space-x-12 items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4 border-b-2 border-secondary-cyan pb-2">Nossa Paixão por Inovação</h2>
+                    <p class="text-gray-600 mb-4">
+                        A *Tech Solutions* nasceu em 2020 com o objetivo de preencher a lacuna entre as necessidades complexas de negócios e as soluções tecnológicas simples, robustas e eficazes. Acreditamos que a tecnologia, quando bem aplicada, é o maior acelerador de crescimento.
+                    </p>
+                    <p class="text-gray-600">
+                        Com uma equipe de engenheiros, desenvolvedores e consultores certificados, garantimos que sua jornada digital seja segura, otimizada e alinhada aos mais altos padrões de mercado.
+                    </p>
+                </div>
+                <!-- Imagem de Placeholder para a Equipe -->
+                <div class="md:w-1/2 rounded-xl overflow-hidden shadow-2xl">
+                    <img src="img/equipe.jpg" alt="Imagem da equipe Tech Solutions" class="w-full h-auto object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO MISSÃO, VISÃO E VALORES (MVV) -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12">Missão, Visão e Valores</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Missão (Usa classe .value-card do style.css) -->
+                <div class="value-card bg-white p-6 rounded-xl shadow-lg border-t-4 border-secondary-cyan">
+                    <div class="text-secondary-cyan mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-primary-blue">Nossa Missão</h3>
+                    <p class="text-gray-600">Prover soluções de TI inovadoras e seguras que impulsionem a eficiência e a competitividade dos nossos clientes.</p>
+                </div>
+
+                <!-- Visão (Usa classe .value-card do style.css) -->
+                <div class="value-card bg-white p-6 rounded-xl shadow-lg border-t-4 border-primary-blue">
+                    <div class="text-primary-blue mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-primary-blue">Nossa Visão</h3>
+                    <p class="text-gray-600">Ser reconhecida como a principal parceira de transformação digital no mercado, sinônimo de excelência técnica e parceria estratégica.</p>
+                </div>
+
+                <!-- Valores (Usa classe .value-card do style.css) -->
+                <div class="value-card bg-white p-6 rounded-xl shadow-lg border-t-4 border-secondary-cyan">
+                    <div class="text-secondary-cyan mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.416A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 4.64.99 1.1 0 00-.73 1.127C2.126 12.062 1 14.043 1 16c0 4.418 5.4 8 11 8s11-3.582 11-8c0-1.957-1.126-3.938-2.652-6.533a.99.99 0 00-.73-1.127z" />
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3 text-primary-blue">Nossos Valores</h3>
+                    <ul class="list-none text-gray-600 text-sm space-y-1">
+                        <li>Ética e Transparência.</li>
+                        <li>Foco no Cliente.</li>
+                        <li>Inovação Contínua.</li>
+                        <li>Excelência Técnica.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO CTA FINAL - Fale com um Especialista -->
+    <section class="bg-primary-blue py-16 text-white text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-4">Quer saber como trabalhamos?</h2>
+            <p class="text-xl mb-8 text-gray-200">
+                Entre em contato e agende uma conversa com nossa equipe para discutirmos seus objetivos.
+            </p>
+            <a href="contato.html" class="inline-block bg-secondary-cyan hover:bg-cyan-500 text-gray-900 font-bold text-lg py-3 px-8 rounded-lg shadow-xl transform transition duration-300 hover:scale-105">
+                Fale com um Especialista
+            </a>
+        </div>
+    </section>
+
+    <!-- RODAPÉ (Footer) e Contato (Consistente com as outras páginas) -->
+    <footer id="contato" class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+            
+            <!-- Coluna 1: Logo e Descrição -->
+                <div>
+                <h4 class="text-xl font-bold mb-4 text-secondary-cyan">F&S TECH</h4>
+                <p class="text-sm text-gray-400">Inovação e excelência em serviços de TI desde 2020.</p>
+            </div>
+            
+            <!-- Coluna 2: Links Rápidos -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Navegação</h4>
+                <ul class="space-y-2 text-sm text-gray-300">
+                    <li><a href="index.html" class="hover:text-secondary-cyan transition duration-300">Início</a></li>
+                    <li><a href="servicos.html" class="hover:text-secondary-cyan transition duration-300">Serviços</a></li>
+                    <li><a href="#" class="hover:text-secondary-cyan transition duration-300">Sobre</a></li>
+                    <li><a href="contato.html" class="hover:text-secondary-cyan transition duration-300">Contato</a></li>
+                </ul>
+            </div>
+            
+            <!-- Coluna 3: Contato -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Fale Conosco</h4>
+                <p class="text-sm text-gray-300">
+                    Email: <a href="mailto:contato@techsolutions.com" class="hover:text-secondary-cyan">contato@techsolutions.com</a>
+                </p>
+                <p class="text-sm text-gray-300">
+                    Telefone: (11) 5555-0000
+                </p>
+                <p class="text-sm text-gray-300 mt-2">
+                    Endereço: Rua da Inovação, 100 - SP
+                </p>
+            </div>
+            
+            <!-- Coluna 4: Mídias Sociais -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Siga-nos</h4>
+                <div class="flex space-x-4">
+                    <!-- Ícones de redes sociais (usando placeholders SVG) -->
+                    <a href="#" aria-label="LinkedIn" class="text-gray-400 hover:text-secondary-cyan transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM4 9h4v12H4zM6 4.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="text-gray-400 hover:text-secondary-cyan transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M22.46 6c-.77.34-1.6.57-2.46.68.89-.53 1.57-1.37 1.89-2.37-.83.49-1.75.84-2.72 1.03-1.63-1.73-4.14-1.84-5.87-.21-1.35 1.35-1.74 3.32-.97 5.06-4.49-.22-8.48-2.38-11.15-5.63-.46.79-.72 1.68-.72 2.67 0 1.85.94 3.48 2.37 4.44-.8-.03-1.55-.25-2.22-.61v.05c0 1.95 1.39 3.59 3.23 3.96-.54.15-1.12.18-1.7.06.51 1.6 1.99 2.77 3.75 2.8-.75.6-1.71.94-2.73.94-.18 0-.35-.01-.52-.03 1.97 1.27 4.31 2.02 6.84 2.02 8.23 0 12.72-6.81 12.72-12.72 0-.2-.01-.4-.02-.6.87-.63 1.62-1.42 2.22-2.32z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Facebook" class="text-gray-400 hover:text-secondary-cyan transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9v-2.89h2.54V9.41c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Direitos Autorais -->
+        <div class="mt-8 pt-6 border-t border-gray-700 text-center text-sm text-gray-500">
+            &copy; 2025 F&S TECH. Todos os direitos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>

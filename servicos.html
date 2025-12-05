@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços - F&S TECH</title>
+    <!-- Carrega o Tailwind CSS para estilização moderna e responsiva -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuração do Tailwind para usar a fonte Inter e cores personalizadas (consistente com index.html) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#1e40af', // Azul escuro da empresa
+                        'secondary-cyan': '#06b6d4', // Ciano para destaque
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Link para a fonte Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Link para a folha de estilo customizada -->
+    <link rel="stylesheet" href="style.css">
+    <!-- O bloco <style> foi removido. O CSS customizado agora está em style.css (classe .services-hero) -->
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+    <!-- CABEÇALHO (Header) e Navegação (Consistente com index.html) -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="index.html" class="text-2xl font-extrabold text-primary-blue flex items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2 text-secondary-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 3v2m6-2v2m-6 12v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 13h10v-2H7v2z"/>
+                </svg>
+                F&S TECH
+            </a>
+            
+            <!-- Links de Navegação (Placeholder) -->
+            <div class="hidden sm:flex space-x-6 items-center">
+                <a href="index.html" class="text-gray-600 hover:text-primary-blue font-medium">Início</a>
+                <a href="#" class="text-primary-blue font-bold border-b-2 border-primary-blue">Serviços</a>
+                <a href="sobre.html" class="text-gray-600 hover:text-primary-blue font-medium">Sobre Nós</a>
+                <a href="contato.html" class="bg-primary-blue hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg shadow-lg transition duration-300">
+                    Fale Conosco
+                </a>
+            </div>
+            
+            <!-- Menu Hamburger (simples) para mobile - CTA principal visível -->
+            <a href="contato.html" class="sm:hidden bg-primary-blue hover:bg-blue-700 text-white font-semibold py-2 px-4 rounded-lg shadow-lg transition duration-300">
+                Contato
+            </a>
+        </nav>
+    </header>
+
+    <!-- SEÇÃO HERO - Introdução aos Serviços (Usa classe .services-hero do style.css) -->
+    <section class="services-hero py-16 text-center">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl font-extrabold text-primary-blue mb-4">
+                Nossos Serviços de Tecnologia
+            </h1>
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                Transforme desafios complexos em soluções eficientes. Oferecemos um portfólio completo de TI para garantir a inovação e o crescimento seguro do seu negócio.
+            </p>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE DETALHES DOS SERVIÇOS -->
+    <section id="detalhes" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">Como Podemos Ajudar Seu Negócio</h2>
+
+            <!-- SERVIÇO 1: INFRAESTRUTURA EM NUVEM -->
+            <div class="flex flex-col md:flex-row items-center mb-16 p-6 md:p-10 bg-gray-50 rounded-xl shadow-lg border-l-4 border-primary-blue">
+                <div class="md:w-1/3 flex justify-center mb-6 md:mb-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-primary-blue" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.971 4 4 0 10-7.85 1.134z" />
+                    </svg>
+                </div>
+                <div class="md:w-2/3 md:pl-10">
+                    <h3 class="text-3xl font-bold text-primary-blue mb-3">1. Infraestrutura em Nuvem e DevOps</h3>
+                    <p class="text-gray-600 mb-4">
+                        Aproveite o poder da nuvem para alcançar agilidade, escalabilidade e resiliência. Nossa expertise em arquitetura Cloud garante performance e otimização de custos.
+                    </p>
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Migração e Configuração para AWS, Azure e GCP.</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Gerenciamento Contínuo e Monitoramento 24/7.</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Implementação de CI/CD e práticas DevOps.</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Otimização de Custos e FinOps.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- SERVIÇO 2: CIBERSEGURANÇA E PROTEÇÃO DE DADOS -->
+            <div class="flex flex-col md:flex-row items-center mb-16 p-6 md:p-10 bg-gray-50 rounded-xl shadow-lg border-l-4 border-secondary-cyan">
+                <div class="md:w-1/3 flex justify-center mb-6 md:mb-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-secondary-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.416A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 4.64.99 1.1 0 00-.73 1.127C2.126 12.062 1 14.043 1 16c0 4.418 5.4 8 11 8s11-3.582 11-8c0-1.957-1.126-3.938-2.652-6.533a.99.99 0 00-.73-1.127z" />
+                    </svg>
+                </div>
+                <div class="md:w-2/3 md:pl-10">
+                    <h3 class="text-3xl font-bold text-primary-blue mb-3">2. Cibersegurança e Conformidade</h3>
+                    <p class="text-gray-600 mb-4">
+                        Proteja seus ativos digitais contra ameaças sofisticadas. Nossas soluções de segurança garantem a integridade dos dados e o cumprimento de regulamentações como a LGPD.
+                    </p>
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Testes de Penetração e Análise de Vulnerabilidades.</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Implementação de SOC (Security Operations Center).</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Treinamento de Conscientização de Segurança.</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Estratégia de Backup e Recuperação de Desastres (DR).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- SERVIÇO 3: DESENVOLVIMENTO DE SOFTWARE PERSONALIZADO -->
+            <div class="flex flex-col md:flex-row items-center mb-16 p-6 md:p-10 bg-gray-50 rounded-xl shadow-lg border-l-4 border-primary-blue">
+                <div class="md:w-1/3 flex justify-center mb-6 md:mb-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-primary-blue" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
+                    </svg>
+                </div>
+                <div class="md:w-2/3 md:pl-10">
+                    <h3 class="text-3xl font-bold text-primary-blue mb-3">3. Desenvolvimento de Software Sob Medida</h3>
+                    <p class="text-gray-600 mb-4">
+                        Criamos soluções digitais que se encaixam perfeitamente nos seus processos de negócio, desde a ideação até o lançamento e manutenção.
+                    </p>
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Desenvolvimento Web Full Stack (React, Angular, Node.js).</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Aplicativos Mobile Nativos e Híbridos.</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Integração de Sistemas (APIs).</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Consultoria e Adoção de Metodologias Ágeis (Scrum, Kanban).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- SERVIÇO 4: SUPORTE E CONSULTORIA -->
+            <div class="flex flex-col md:flex-row items-center p-6 md:p-10 bg-gray-50 rounded-xl shadow-lg border-l-4 border-secondary-cyan">
+                <div class="md:w-1/3 flex justify-center mb-6 md:mb-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-secondary-cyan" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M18.364 5.636l-3.536 3.536m-4.478 4.478l-3.536 3.536M18.364 18.364l-3.536-3.536m-4.478-4.478l-3.536-3.536M12 22a10 10 0 110-20 10 10 0 010 20z" />
+                    </svg>
+                </div>
+                <div class="md:w-2/3 md:pl-10">
+                    <h3 class="text-3xl font-bold text-primary-blue mb-3">4. Suporte Técnico e Consultoria Estratégica</h3>
+                    <p class="text-gray-600 mb-4">
+                        Oferecemos suporte técnico de alto nível e consultoria para alinhar sua estratégia de TI com os objetivos de negócio.
+                    </p>
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Service Desk Níveis 1, 2 e 3 (Atendimento Rápido).</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Monitoramento Proativo de Infraestrutura 24/7.</li>
+                        <li class="flex items-start"><span class="mr-2 text-secondary-cyan font-bold">&#10003;</span> Planejamento e Governança de TI (ITIL).</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SEÇÃO CTA FINAL - Solicite um Orçamento -->
+    <section class="bg-primary-blue py-16 text-white text-center">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold mb-4">Pronto para Inovar?</h2>
+            <p class="text-xl mb-8 text-gray-200">
+                Fale com nossos especialistas e receba uma proposta personalizada para o seu desafio.
+            </p>
+            <a href="contato.html" class="inline-block bg-secondary-cyan hover:bg-cyan-500 text-gray-900 font-bold text-lg py-3 px-8 rounded-lg shadow-xl transform transition duration-300 hover:scale-105">
+                Solicite seu Orçamento Gratuito
+            </a>
+        </div>
+    </section>
+
+    <!-- RODAPÉ (Footer) e Contato (Consistente com index.html) -->
+    <footer id="contato" class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+            
+            <!-- Coluna 1: Logo e Descrição -->
+             <div>
+                <h4 class="text-xl font-bold mb-4 text-secondary-cyan">F&S TECH</h4>
+                <p class="text-sm text-gray-400">Inovação e excelência em serviços de TI desde 2020.</p>
+            </div>
+            
+            <!-- Coluna 2: Links Rápidos -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Navegação</h4>
+                <ul class="space-y-2 text-sm text-gray-300">
+                    <li><a href="index.html" class="hover:text-secondary-cyan transition duration-300">Início</a></li>
+                    <li><a href="#" class="hover:text-secondary-cyan transition duration-300">Serviços</a></li>
+                    <li><a href="sobre.html" class="hover:text-secondary-cyan transition duration-300">Sobre</a></li>
+                    <li><a href="contato.html" class="hover:text-secondary-cyan transition duration-300">Contato</a></li>
+                </ul>
+            </div>
+            
+            <!-- Coluna 3: Contato -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Fale Conosco</h4>
+                <p class="text-sm text-gray-300">
+                    Email: <a href="mailto:contato@techsolutions.com" class="hover:text-secondary-cyan">contato@techsolutions.com</a>
+                </p>
+                <p class="text-sm text-gray-300">
+                    Telefone: (11) 5555-0000
+                </p>
+                <p class="text-sm text-gray-300 mt-2">
+                    Endereço: Rua da Inovação, 100 - SP
+                </p>
+            </div>
+            
+            <!-- Coluna 4: Mídias Sociais -->
+            <div>
+                <h4 class="text-lg font-semibold mb-4">Siga-nos</h4>
+                <div class="flex space-x-4">
+                    <!-- Ícones de redes sociais (usando placeholders SVG) -->
+                    <a href="#" aria-label="LinkedIn" class="text-gray-400 hover:text-secondary-cyan transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM4 9h4v12H4zM6 4.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="text-gray-400 hover:text-secondary-cyan transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M22.46 6c-.77.34-1.6.57-2.46.68.89-.53 1.57-1.37 1.89-2.37-.83.49-1.75.84-2.72 1.03-1.63-1.73-4.14-1.84-5.87-.21-1.35 1.35-1.74 3.32-.97 5.06-4.49-.22-8.48-2.38-11.15-5.63-.46.79-.72 1.68-.72 2.67 0 1.85.94 3.48 2.37 4.44-.8-.03-1.55-.25-2.22-.61v.05c0 1.95 1.39 3.59 3.23 3.96-.54.15-1.12.18-1.7.06.51 1.6 1.99 2.77 3.75 2.8-.75.6-1.71.94-2.73.94-.18 0-.35-.01-.52-.03 1.97 1.27 4.31 2.02 6.84 2.02 8.23 0 12.72-6.81 12.72-12.72 0-.2-.01-.4-.02-.6.87-.63 1.62-1.42 2.22-2.32z"/></svg>
+                    </a>
+                      <a href="#" aria-label="Facebook" class="text-gray-400 hover:text-secondary-cyan transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9v-2.89h2.54V9.41c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Direitos Autorais -->
+        <div class="mt-8 pt-6 border-t border-gray-700 text-center text-sm text-gray-500">
+            &copy; 2025 F&S TECH. Todos os direitos reservados.
+        </div>
+    </footer>
+
+</body>
+</html>
